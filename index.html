@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A collection of machine learning PDF documents.">
+<title>Machine Learning · PDF Collection</title>
+<style>
+:root{color-scheme:light;--ink:#19352c;--muted:#627369;--line:#d7ded2}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f5ed;color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:auto;padding:36px 32px 56px}
+.masthead{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:24px;border-bottom:1px solid var(--line);font-size:12px;font-weight:650;letter-spacing:.12em;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{width:16px;height:16px;background:#597a50;border-radius:3px;transform:rotate(-12deg)}
+.masthead>span{color:var(--muted)}
+header{padding:62px 0 42px}
+.eyebrow{color:#63794f;font-size:12px;font-weight:650;letter-spacing:.16em;text-transform:uppercase}
+h1{margin:14px 0 18px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(42px,7vw,76px);line-height:1.04;font-weight:400;letter-spacing:-.045em}
+header p{color:var(--muted);font-size:16px;line-height:1.7;max-width:540px;margin-bottom:0}
+.toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;margin-bottom:22px}
+#count{font-size:13px;color:var(--muted)}
+input{width:min(100%,320px);padding:12px 15px;border:1px solid var(--line);border-radius:7px;background:#fffefa;color:var(--ink);font:inherit;font-size:14px}
+:focus-visible{outline:3px solid #6e8e56;outline-offset:4px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{display:flex;flex-direction:column;min-height:220px;padding:24px;background:#fffefa;border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
+.card:hover{border-color:#839b73;transform:translateY(-3px);box-shadow:0 7px 20px #19352c09}
+.top,.bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted)}
+.badge{color:#486641;background:#eaf0e2;border-radius:4px;padding:5px 8px;font-size:10px;letter-spacing:.09em;font-weight:700}
+h2{margin:28px 0;font-size:17px;line-height:1.5;font-weight:550;overflow-wrap:anywhere}
+.bottom{margin-top:auto}.bottom span:last-child{color:#49643c}
+footer{display:flex;justify-content:space-between;gap:16px;margin-top:36px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+[hidden]{display:none!important}
+#empty{padding:40px 0;color:var(--muted)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){main{padding:24px 20px 36px}header{padding-top:42px}.grid{grid-template-columns:1fr}.card{min-height:200px}.toolbar input{width:100%}.masthead{font-size:10px}footer{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="masthead"><div class="brand"><span class="mark" aria-hidden="true"></span>The learning library</div><span>PDF collection</span></div>
+<header><div class="eyebrow">A place to keep learning</div><h1>Machine learning,<br>on the shelf.</h1><p>A collection of notes and reading material. Choose a document to start reading.</p></header>
+<div class="toolbar"><span id="count" role="status">10 documents</span><label class="sr-only" for="search">Search documents by filename</label><input id="search" type="search" placeholder="Search the collection…" autocomplete="off"></div>
+<section class="grid" aria-label="PDF documents">
+<a class="card" href="Classical_ML.pdf" target="_blank" rel="noopener"><div class="top"><span class="badge">PDF</span><span>01</span></div><h2>Classical_ML.pdf</h2><div class="bottom"><span>555 KB</span><span>Open document ↗</span></div></a>
+<a class="card" href="Deep_Learning_Mathematics.pdf" target="_blank" rel="noopener"><div class="top"><span class="badge">PDF</span><span>02</span></div><h2>Deep_Learning_Mathematics.pdf</h2><div class="bottom"><span>370 KB</span><span>Open document ↗</span></div></a>
+<a class="card" href="Generative_Models.pdf" target="_blank" rel="noopener"><div class="top"><span class="badge">PDF</span><span>03</span></div><h2>Generative_Models.pdf</h2><div class="bottom"><span>337 KB</span><span>Open document ↗</span></div></a>
+<a class="card" href="ml_regression.pdf" target="_blank" rel="noopener"><div class="top"><span class="badge">PDF</span><span>04</span></div><h2>ml_regression.pdf</h2><div class="bottom"><span>423 KB</span><span>Open document ↗</span></div></a>
+<a class="card" href="Optimization_Theory.pdf" target="_blank" rel="noopener"><div class="top"><span class="badge">PDF</span><span>05</span></div><h2>Optimization_Theory.pdf</h2><div class="bottom"><span>437 KB</span><span>Open document ↗</span></div></a>
+<a class="card" href="Probabilistic_ML.pdf" target="_blank" rel="noopener"><div class="top"><span class="badge">PDF</span><span>06</span></div><h2>Probabilistic_ML.pdf</h2><div class="bottom"><span>366 KB</span><span>Open document ↗</span></div></a>
+<a class="card" href="reinforcement_learning.pdf" target="_blank" rel="noopener"><div class="top"><span class="badge">PDF</span><span>07</span></div><h2>reinforcement_learning.pdf</h2><div class="bottom"><span>243 KB</span><span>Open document ↗</span></div></a>
+<a class="card" href="statistical_learning.pdf" target="_blank" rel="noopener"><div class="top"><span class="badge">PDF</span><span>08</span></div><h2>statistical_learning.pdf</h2><div class="bottom"><span>445 KB</span><span>Open document ↗</span></div></a>
+<a class="card" href="Transformers_and_LLMs.pdf" target="_blank" rel="noopener"><div class="top"><span class="badge">PDF</span><span>09</span></div><h2>Transformers_and_LLMs.pdf</h2><div class="bottom"><span>376 KB</span><span>Open document ↗</span></div></a>
+<a class="card" href="Unsupervised_Learning.pdf" target="_blank" rel="noopener"><div class="top"><span class="badge">PDF</span><span>10</span></div><h2>Unsupervised_Learning.pdf</h2><div class="bottom"><span>394 KB</span><span>Open document ↗</span></div></a>
+</section>
+<p id="empty" hidden>No documents match your search.</p>
+<footer><span>Your collection. One shelf.</span><span>Documents open in a new tab ↗</span></footer>
+</main>
+<script>
+const search = document.querySelector('#search');
+const cards = [...document.querySelectorAll('.card')];
+search.addEventListener('input', () => {
+  const query = search.value.trim().toLowerCase();
+  let visible = 0;
+  cards.forEach(card => {
+    const match = card.querySelector('h2').textContent.toLowerCase().includes(query);
+    card.hidden = !match;
+    if (match) visible++;
+  });
+  document.querySelector('#count').textContent = query ? `${visible} of ${cards.length} documents` : `${cards.length} documents`;
+  document.querySelector('#empty').hidden = visible !== 0;
+});
+</script>
+</body>
+</html>
